@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "live-casi"
+version = "1.0.0"
+description = "CASI structural-analysis toolkit for cipher validation, compression-assisted security indicators, and reproducible Nano-CASI artifacts."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+authors = [
+    {name = "David Tom Foss", email = "d.foss@ieee.org"},
+]
+keywords = [
+    "cryptography", "cryptanalysis", "encryption", "security",
+    "testing", "validation", "CASI", "cipher", "black-box",
+    "nano-iot", "lightweight-cryptography", "speck", "simon", "ieee-nano",
+    "pcap", "network", "tls", "knowledge-graph", "causal",
+    "channel-probe", "inference", "post-quantum", "pqc",
+    "ml-kem", "kyber", "dilithium", "hqc",
+    "ai-detection", "academia", "dissertation", "plagiarism",
+    "chatgpt", "deepl", "text-analysis", "authorship",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security :: Cryptography",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = [
+    "numpy>=1.20",
+]
+
+[project.optional-dependencies]
+network = ["scapy>=2.5"]
+causal = ["dotcausal>=0.3.1"]
+pqc = ["pqcrypto>=0.4.0"]
+academia = ["transformers>=4.20"]
+all = ["scapy>=2.5", "dotcausal>=0.3.1", "pqcrypto>=0.4.0", "transformers>=4.20"]
+
+[project.urls]
+Homepage = "https://github.com/DT-Foss/live-casi"
+Documentation = "https://github.com/DT-Foss/live-casi#readme"
+Repository = "https://github.com/DT-Foss/live-casi"
+Issues = "https://github.com/DT-Foss/live-casi/issues"
+Nano-CASI-Artifact = "https://github.com/DT-Foss/live-casi/tree/main/live_casi/artifacts/nano_casi_ieee_nano_2026"
+
+[project.scripts]
+live-casi = "live_casi:main"
+
+[tool.setuptools.packages.find]
+include = ["live_casi*"]
+
+[tool.setuptools.package-data]
+live_casi = ["artifacts/nano_casi_ieee_nano_2026/**/*"]
