@@ -28,7 +28,7 @@ pip install "live-casi[all]"       # all optional dependencies
 
 ## Nano-CASI IEEE NANO 2026 Artifact
 
-Version `1.0.0` includes the Nano-CASI camera-ready artifact under:
+Version `1.0.1` includes the Nano-CASI camera-ready artifact under:
 
 ```text
 live_casi/artifacts/nano_casi_ieee_nano_2026/

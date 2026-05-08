@@ -1,6 +1,6 @@
 # Nano-CASI IEEE NANO 2026 Artifact
 
-This artifact is bundled with `live-casi` v1.0.0 and accompanies the IEEE NANO 2026 camera-ready paper:
+This artifact is bundled with `live-casi` v1.0.1 and accompanies the IEEE NANO 2026 camera-ready paper:
 
 > Compression-Based Trust Verification of Lightweight Ciphers Deployed in Nano-IoT Communication Standards
 
