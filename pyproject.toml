@@ -7,7 +7,7 @@ name = "live-casi"
 version = "1.0.1"
 description = "CASI structural-analysis toolkit for cipher validation, compression-assisted security indicators, and reproducible Nano-CASI artifacts."
 readme = "README.md"
-license = "MIT"
+license = "PolyForm-Noncommercial-1.0.0"
 requires-python = ">=3.8"
 authors = [
     {name = "David Tom Foss", email = "d.foss@ieee.org"},

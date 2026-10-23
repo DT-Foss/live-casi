@@ -112,4 +112,4 @@ Deployed in Nano-IoT Communication Standards," IEEE NANO, 2026.
 
 ## License
 
-MIT
+PolyForm Noncommercial License 1.0.0. See [LICENSE](LICENSE). Commercial licenses: Wirkung Inc. (d.foss@ieee.org).
